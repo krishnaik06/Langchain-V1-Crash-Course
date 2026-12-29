@@ -12,7 +12,11 @@ This repository contains my hands-on learning journey through the **LangChain V1
 The course helped me explore the LangChain ecosystem and understand how to work with Large Language Models (LLMs) using Python.
 
 My goal was to strengthen my practical understanding of Generative AI development and learn how different components can be integrated to build LLM-powered applications.
-
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
+![LLM](https://img.shields.io/badge/LLM-Generative_AI-purple?style=for-the-badge)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ## 🎯 Learning Objectives
 
 - Understand the LangChain ecosystem and its architecture.
